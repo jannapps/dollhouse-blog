@@ -36,7 +36,7 @@ group :development, :test do
   gem "debug", "~> 1.11", platforms: %i[ mri windows ], require: "debug/prelude"
 
   # Security auditing (latest: 0.9.2, supports Ruby 3.2+)
-  gem "bundler-audit", "~> 0.9.2", require: false
+  gem "bundler-audit", "~> 0.9.3", require: false
 
   # Static analysis for security vulnerabilities (latest: 7.1.0, requires Ruby 3.1+)
   gem "brakeman", "~> 7.1", require: false
