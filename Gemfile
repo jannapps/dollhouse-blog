@@ -53,5 +53,5 @@ end
 group :test do
   # System testing (Capybara 3.40.0 requires Ruby 3.0+, selenium-webdriver 4.30+)
   gem "capybara", "~> 3.40"
-  gem "selenium-webdriver", "~> 4.30"
+  gem "selenium-webdriver", "~> 4.39"
 end
