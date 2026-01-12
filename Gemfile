@@ -15,7 +15,7 @@ gem "puma", "~> 7.1"
 gem "propshaft", "~> 1.0"
 
 # JavaScript and CSS
-gem "importmap-rails", "~> 2.0"
+gem "importmap-rails", "~> 2.2"
 gem "turbo-rails", "~> 2.0"
 gem "stimulus-rails", "~> 1.3"
 
