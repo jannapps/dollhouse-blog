@@ -3,7 +3,7 @@ source "https://rubygems.org"
 ruby "3.2.9"
 
 # Core Rails framework
-gem "rails", "8.1.1"
+gem "rails", "8.1.2"
 
 # Database
 gem "sqlite3", "~> 2.1"
